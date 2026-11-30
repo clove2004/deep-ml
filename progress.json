@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:21:15.840Z",
+  "generated_at": "2026-11-30T12:42:38.342Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -1719,6 +1719,19 @@
       "path": "math/0044-class-imbalance-and-proper-scoring",
       "first_solved_at": "2026-11-30T11:21:14.494Z",
       "last_pushed_at": "2026-11-30T11:21:14.494Z"
+    },
+    "problem:357": {
+      "kind": "problem",
+      "id": "357",
+      "title": "Handle Imbalanced Data with SMOTE",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/357",
+      "path": "problems/0357-handle-imbalanced-data-with-smote",
+      "first_solved_at": "2026-11-30T12:42:37.772Z",
+      "last_pushed_at": "2026-11-30T12:42:37.772Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
