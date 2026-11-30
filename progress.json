@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:00:02.043Z",
+  "generated_at": "2026-11-30T10:18:22.789Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -1682,6 +1682,19 @@
       "last_pushed_at": "2026-11-30T09:00:03.145Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:280": {
+      "kind": "problem",
+      "id": "280",
+      "title": "Implement RBF (Gaussian) Kernel Function",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/280",
+      "path": "problems/0280-implement-rbf-gaussian-kernel-function",
+      "first_solved_at": "2026-11-30T10:18:21.861Z",
+      "last_pushed_at": "2026-11-30T10:18:21.861Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
