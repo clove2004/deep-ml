@@ -6,6 +6,8 @@ def balance_undersample(data: list) -> list:
     data: list of (sample, label) tuples
     Returns: list of (sample, label) tuples, order-preserving
     """
+    if not data:
+        return []
     dic = dict()
     mn = 1e10
     for sample, label in data:
