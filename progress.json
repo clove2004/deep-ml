@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:51:01.207Z",
+  "generated_at": "2026-11-30T18:48:32.514Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -1797,6 +1797,19 @@
       "last_pushed_at": "2026-11-30T17:50:59.394Z",
       "language": "python",
       "lines": 34
+    },
+    "lab:22": {
+      "kind": "lab",
+      "id": "22",
+      "title": "Fix Overfitting with Regularization (Sklearn)",
+      "difficulty": "easy",
+      "category": "Regularized Regression",
+      "url": "https://www.deep-ml.com/labs/22",
+      "path": "labs/0022-fix-overfitting-with-regularization-sklearn",
+      "first_solved_at": "2026-11-30T18:48:29.675Z",
+      "last_pushed_at": "2026-11-30T18:48:29.675Z",
+      "language": "python",
+      "lines": 76
     }
   }
 }
