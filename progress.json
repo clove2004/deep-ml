@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:43:19.956Z",
+  "generated_at": "2026-12-01T08:14:37.807Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -1823,6 +1823,19 @@
       "last_pushed_at": "2026-12-01T05:43:18.981Z",
       "language": "python",
       "lines": 81
+    },
+    "lab:35": {
+      "kind": "lab",
+      "id": "35",
+      "title": "Design Your Own Tabular Classifier",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/labs/35",
+      "path": "labs/0035-design-your-own-tabular-classifier",
+      "first_solved_at": "2026-12-01T08:14:36.850Z",
+      "last_pushed_at": "2026-12-01T08:14:36.850Z",
+      "language": "python",
+      "lines": 94
     }
   }
 }
