@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**142** solved · 128 problems · 9 labs · 5 math · 0 intuition
+**143** solved · 128 problems · 10 labs · 5 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -154,6 +154,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Design Your Own Tabular Classifier](https://www.deep-ml.com/labs/35) | medium | 2026-12-01 | [solution](labs/0035-design-your-own-tabular-classifier) |
 | [Fix Overfitting with Regularization (NumPy)](https://www.deep-ml.com/labs/21) | medium | 2026-12-01 | [solution](labs/0021-fix-overfitting-with-regularization-numpy) |
 | [Numpy: Design Your Own Dimensionality Reduction](https://www.deep-ml.com/labs/14) | medium | 2026-11-28 | [solution](labs/0014-numpy-design-your-own-dimensionality-reduction) |
+| [Build a Tree for a Random Forest](https://www.deep-ml.com/labs/26) | hard | 2026-12-02 | [solution](labs/0026-build-a-tree-for-a-random-forest) |
 
 ## Math
 
