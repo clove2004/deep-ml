@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:14:09.645Z",
+  "generated_at": "2026-12-02T10:00:03.476Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -1849,6 +1849,17 @@
       "last_pushed_at": "2026-12-02T04:14:08.647Z",
       "language": "python",
       "lines": 155
+    },
+    "math:41": {
+      "kind": "math",
+      "id": "41",
+      "title": "The EM Algorithm",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/41",
+      "path": "math/0041-the-em-algorithm",
+      "first_solved_at": "2026-12-02T10:00:02.220Z",
+      "last_pushed_at": "2026-12-02T10:00:02.220Z"
     }
   }
 }
