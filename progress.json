@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:15:35.342Z",
+  "generated_at": "2026-12-02T17:18:20.448Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -1971,6 +1971,19 @@
       "last_pushed_at": "2026-12-02T15:15:35.439Z",
       "language": "python",
       "lines": 36
+    },
+    "problem:346": {
+      "kind": "problem",
+      "id": "346",
+      "title": "Implement Stacking Classifier",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/346",
+      "path": "problems/0346-implement-stacking-classifier",
+      "first_solved_at": "2026-12-02T17:18:20.476Z",
+      "last_pushed_at": "2026-12-02T17:18:20.476Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }
