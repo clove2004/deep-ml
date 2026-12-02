@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:00:03.476Z",
+  "generated_at": "2026-12-02T10:05:56.819Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -1860,6 +1860,17 @@
       "path": "math/0041-the-em-algorithm",
       "first_solved_at": "2026-12-02T10:00:02.220Z",
       "last_pushed_at": "2026-12-02T10:00:02.220Z"
+    },
+    "math:27": {
+      "kind": "math",
+      "id": "27",
+      "title": "Statistical Inference",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/27",
+      "path": "math/0027-statistical-inference",
+      "first_solved_at": "2026-12-02T10:05:56.566Z",
+      "last_pushed_at": "2026-12-02T10:05:56.566Z"
     }
   }
 }
