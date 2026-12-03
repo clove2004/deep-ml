@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:50:04.147Z",
+  "generated_at": "2026-12-03T20:37:17.205Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -2192,6 +2192,19 @@
       "last_pushed_at": "2026-12-03T19:50:03.600Z",
       "language": "python",
       "lines": 39
+    },
+    "lab:27": {
+      "kind": "lab",
+      "id": "27",
+      "title": "Combine Trained Models into an Ensemble",
+      "difficulty": "medium",
+      "category": "Ensembles",
+      "url": "https://www.deep-ml.com/labs/27",
+      "path": "labs/0027-combine-trained-models-into-an-ensemble",
+      "first_solved_at": "2026-12-03T20:37:16.466Z",
+      "last_pushed_at": "2026-12-03T20:37:16.466Z",
+      "language": "python",
+      "lines": 81
     }
   }
 }
