@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**158** solved · 139 problems · 10 labs · 9 math · 0 intuition
+**159** solved · 140 problems · 10 labs · 9 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -100,6 +100,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gaussian Random Projection (Johnson-Lindenstrauss)](https://www.deep-ml.com/problems/822) | medium | 2026-11-26 | [solution](problems/0822-gaussian-random-projection-johnson-lindenstrauss) |
 | [Generate Sorted Polynomial Features](https://www.deep-ml.com/problems/32) | medium | 2026-11-27 | [solution](problems/0032-generate-sorted-polynomial-features) |
 | [Handle Imbalanced Data with SMOTE](https://www.deep-ml.com/problems/357) | medium | 2026-11-30 | [solution](problems/0357-handle-imbalanced-data-with-smote) |
+| [Implement DBSCAN Clustering Algorithm](https://www.deep-ml.com/problems/259) | medium | 2026-12-03 | [solution](problems/0259-implement-dbscan-clustering-algorithm) |
 | [Implement Gradient Boosting Regressor Step](https://www.deep-ml.com/problems/344) | medium | 2026-12-02 | [solution](problems/0344-implement-gradient-boosting-regressor-step) |
 | [Implement Grid Search](https://www.deep-ml.com/problems/288) | medium | 2026-11-27 | [solution](problems/0288-implement-grid-search) |
 | [Implement K-Fold Cross-Validation](https://www.deep-ml.com/problems/18) | medium | 2026-11-27 | [solution](problems/0018-implement-k-fold-cross-validation) |
