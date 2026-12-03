@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:00:03.812Z",
+  "generated_at": "2026-12-03T19:32:23.447Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -2166,6 +2166,19 @@
       "last_pushed_at": "2026-12-03T19:00:03.122Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:798": {
+      "kind": "problem",
+      "id": "798",
+      "title": "Linear Discriminant Analysis (LDA) Binary Classifier",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/798",
+      "path": "problems/0798-linear-discriminant-analysis-lda-binary-classifier",
+      "first_solved_at": "2026-12-03T19:32:19.975Z",
+      "last_pushed_at": "2026-12-03T19:32:19.975Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }
