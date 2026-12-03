@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:22:32.282Z",
+  "generated_at": "2026-12-03T13:14:16.770Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -2088,6 +2088,19 @@
       "last_pushed_at": "2026-12-03T11:22:32.497Z",
       "language": "python",
       "lines": 68
+    },
+    "problem:368": {
+      "kind": "problem",
+      "id": "368",
+      "title": "Calculate BIC/AIC for Model Selection",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/368",
+      "path": "problems/0368-calculate-bic-aic-for-model-selection",
+      "first_solved_at": "2026-12-03T13:14:16.453Z",
+      "last_pushed_at": "2026-12-03T13:14:16.453Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
