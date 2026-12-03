@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:32:23.447Z",
+  "generated_at": "2026-12-03T19:50:04.147Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -2179,6 +2179,19 @@
       "last_pushed_at": "2026-12-03T19:32:19.975Z",
       "language": "python",
       "lines": 31
+    },
+    "problem:799": {
+      "kind": "problem",
+      "id": "799",
+      "title": "Quadratic Discriminant Analysis (QDA) Classifier",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/799",
+      "path": "problems/0799-quadratic-discriminant-analysis-qda-classifier",
+      "first_solved_at": "2026-12-03T19:50:03.600Z",
+      "last_pushed_at": "2026-12-03T19:50:03.600Z",
+      "language": "python",
+      "lines": 39
     }
   }
 }
