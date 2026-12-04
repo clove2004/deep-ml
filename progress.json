@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:58:38.724Z",
+  "generated_at": "2026-12-04T19:02:03.302Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -2556,6 +2556,19 @@
       "last_pushed_at": "2026-12-04T18:58:38.637Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:145": {
+      "kind": "problem",
+      "id": "145",
+      "title": "Adagrad Optimizer",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/145",
+      "path": "problems/0145-adagrad-optimizer",
+      "first_solved_at": "2026-12-04T19:02:03.486Z",
+      "last_pushed_at": "2026-12-04T19:02:03.486Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
