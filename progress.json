@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:54:39.077Z",
+  "generated_at": "2026-12-04T09:55:46.975Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -2244,6 +2244,19 @@
       "last_pushed_at": "2026-12-04T09:54:38.485Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:42": {
+      "kind": "problem",
+      "id": "42",
+      "title": "Implement ReLU Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/42",
+      "path": "problems/0042-implement-relu-activation-function",
+      "first_solved_at": "2026-12-04T09:55:46.443Z",
+      "last_pushed_at": "2026-12-04T09:55:46.443Z",
+      "language": "python",
+      "lines": 4
     }
   }
 }
