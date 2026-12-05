@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:28:26.199Z",
+  "generated_at": "2026-12-05T04:38:09.501Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -2647,6 +2647,19 @@
       "last_pushed_at": "2026-12-05T04:28:26.490Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:1236": {
+      "kind": "problem",
+      "id": "1236",
+      "title": "One Adam Update Step",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1236",
+      "path": "problems/1236-one-adam-update-step",
+      "first_solved_at": "2026-12-05T04:38:09.536Z",
+      "last_pushed_at": "2026-12-05T04:38:09.536Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
