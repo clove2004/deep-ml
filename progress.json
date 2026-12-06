@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:04:00.739Z",
+  "generated_at": "2026-12-06T12:22:26.684Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -2777,6 +2777,19 @@
       "last_pushed_at": "2026-12-06T11:04:00.596Z",
       "language": "python",
       "lines": 40
+    },
+    "lab:4": {
+      "kind": "lab",
+      "id": "4",
+      "title": "MNIST: Classification Loss (with Gradient)",
+      "difficulty": "hard",
+      "category": "Loss Functions",
+      "url": "https://www.deep-ml.com/labs/4",
+      "path": "labs/0004-mnist-classification-loss-with-gradient",
+      "first_solved_at": "2026-12-06T12:22:26.505Z",
+      "last_pushed_at": "2026-12-06T12:22:26.505Z",
+      "language": "python",
+      "lines": 43
     }
   }
 }
