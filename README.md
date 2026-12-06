@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**214** solved · 191 problems · 14 labs · 9 math · 0 intuition
+**215** solved · 191 problems · 15 labs · 9 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -216,6 +216,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Train a Linear Regression Model](https://www.deep-ml.com/labs/18) | easy | 2026-11-27 | [solution](labs/0018-train-a-linear-regression-model) |
 | [Combine Trained Models into an Ensemble](https://www.deep-ml.com/labs/27) | medium | 2026-12-03 | [solution](labs/0027-combine-trained-models-into-an-ensemble) |
 | [Data Preprocessing: Handling Missing Values](https://www.deep-ml.com/labs/11) | medium | 2026-11-27 | [solution](labs/0011-data-preprocessing-handling-missing-values) |
+| [Design Your Own Optimizer (NumPy)](https://www.deep-ml.com/labs/8) | medium | 2026-12-06 | [solution](labs/0008-design-your-own-optimizer-numpy) |
 | [Design Your Own Tabular Classifier](https://www.deep-ml.com/labs/35) | medium | 2026-12-01 | [solution](labs/0035-design-your-own-tabular-classifier) |
 | [Few-Shot Classification with Cluster-Based Label Propagation](https://www.deep-ml.com/labs/28) | medium | 2026-12-04 | [solution](labs/0028-few-shot-classification-with-cluster-based-label-propagation) |
 | [Fix Overfitting with Regularization (NumPy)](https://www.deep-ml.com/labs/21) | medium | 2026-12-01 | [solution](labs/0021-fix-overfitting-with-regularization-numpy) |
