@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:28:21.775Z",
+  "generated_at": "2026-12-07T08:53:22.691Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -2972,6 +2972,19 @@
       "last_pushed_at": "2026-12-07T08:28:21.788Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:909": {
+      "kind": "problem",
+      "id": "909",
+      "title": "Gradient Clipping by Norm",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/909",
+      "path": "problems/0909-gradient-clipping-by-norm",
+      "first_solved_at": "2026-12-07T08:53:22.390Z",
+      "last_pushed_at": "2026-12-07T08:53:22.390Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
