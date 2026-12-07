@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:35:43.313Z",
+  "generated_at": "2026-12-07T12:33:34.366Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -3063,6 +3063,19 @@
       "last_pushed_at": "2026-12-07T11:35:43.482Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:190": {
+      "kind": "problem",
+      "id": "190",
+      "title": "Overlapping Max Pooling",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/190",
+      "path": "problems/0190-overlapping-max-pooling",
+      "first_solved_at": "2026-12-07T12:33:33.668Z",
+      "last_pushed_at": "2026-12-07T12:33:33.668Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
