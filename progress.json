@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:22:58.116Z",
+  "generated_at": "2026-12-07T15:35:14.691Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -3154,6 +3154,19 @@
       "last_pushed_at": "2026-12-07T15:22:57.203Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:903": {
+      "kind": "problem",
+      "id": "903",
+      "title": "Implement a Custom `autograd.Function`",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/903",
+      "path": "problems/0903-implement-a-custom-autograd-function",
+      "first_solved_at": "2026-12-07T15:35:15.005Z",
+      "last_pushed_at": "2026-12-07T15:35:15.005Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
