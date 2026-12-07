@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:01:33.900Z",
+  "generated_at": "2026-12-07T14:17:33.108Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -3115,6 +3115,19 @@
       "last_pushed_at": "2026-12-07T14:01:34.248Z",
       "language": "python",
       "lines": 53
+    },
+    "problem:1232": {
+      "kind": "problem",
+      "id": "1232",
+      "title": "Conv2d Output Shape",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1232",
+      "path": "problems/1232-conv2d-output-shape",
+      "first_solved_at": "2026-12-07T14:17:32.525Z",
+      "last_pushed_at": "2026-12-07T14:17:32.525Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
