@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:32:42.426Z",
+  "generated_at": "2026-12-09T05:20:56.867Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -3206,6 +3206,19 @@
       "last_pushed_at": "2026-12-09T04:32:42.423Z",
       "language": "python",
       "lines": 40
+    },
+    "problem:54": {
+      "kind": "problem",
+      "id": "54",
+      "title": "Implementing a Simple RNN",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/54",
+      "path": "problems/0054-implementing-a-simple-rnn",
+      "first_solved_at": "2026-12-09T05:20:56.730Z",
+      "last_pushed_at": "2026-12-09T05:20:56.730Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
