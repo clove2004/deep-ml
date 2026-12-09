@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**249** solved · 219 problems · 21 labs · 9 math · 0 intuition
+**250** solved · 220 problems · 21 labs · 9 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -220,6 +220,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Two-Layer MLP Forward Pass](https://www.deep-ml.com/problems/1225) | medium | 2026-12-04 | [solution](problems/1225-two-layer-mlp-forward-pass) |
 | [Decision Tree Learning](https://www.deep-ml.com/problems/20) | hard | 2026-11-27 | [solution](problems/0020-decision-tree-learning) |
 | [Determinant of a 4x4 Matrix using Laplace's Expansion (hard)](https://www.deep-ml.com/problems/13) | hard | 2026-11-27 | [solution](problems/0013-determinant-of-a-4x4-matrix-using-laplace-s-expansion-hard) |
+| [Implement a Simple RNN with Backpropagation Through Time (BPTT)](https://www.deep-ml.com/problems/62) | hard | 2026-12-09 | [solution](problems/0062-implement-a-simple-rnn-with-backpropagation-through-time-bptt) |
 | [Implement AdaBoost Fit Method](https://www.deep-ml.com/problems/38) | hard | 2026-12-02 | [solution](problems/0038-implement-adaboost-fit-method) |
 | [Implement Bagging Classifier from Scratch](https://www.deep-ml.com/problems/307) | hard | 2026-12-02 | [solution](problems/0307-implement-bagging-classifier-from-scratch) |
 | [Implement Stacking Classifier](https://www.deep-ml.com/problems/346) | hard | 2026-12-02 | [solution](problems/0346-implement-stacking-classifier) |
