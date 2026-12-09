@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:33:22.571Z",
+  "generated_at": "2026-12-09T08:12:11.376Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -3297,6 +3297,19 @@
       "last_pushed_at": "2026-12-09T07:33:22.789Z",
       "language": "python",
       "lines": 56
+    },
+    "problem:904": {
+      "kind": "problem",
+      "id": "904",
+      "title": "Implement Multi-Head Self-Attention",
+      "difficulty": "hard",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/904",
+      "path": "problems/0904-implement-multi-head-self-attention",
+      "first_solved_at": "2026-12-09T08:12:10.386Z",
+      "last_pushed_at": "2026-12-09T08:12:10.386Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
