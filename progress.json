@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:38:36.764Z",
+  "generated_at": "2026-12-09T04:32:42.426Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -3193,6 +3193,19 @@
       "last_pushed_at": "2026-12-09T03:38:36.164Z",
       "language": "python",
       "lines": 113
+    },
+    "lab:2": {
+      "kind": "lab",
+      "id": "2",
+      "title": "MNIST: Design-Your-Own tiny Pytorch Model",
+      "difficulty": "medium",
+      "category": "Model Architecture",
+      "url": "https://www.deep-ml.com/labs/2",
+      "path": "labs/0002-mnist-design-your-own-tiny-pytorch-model",
+      "first_solved_at": "2026-12-09T04:32:42.423Z",
+      "last_pushed_at": "2026-12-09T04:32:42.423Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
