@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:50:37.537Z",
+  "generated_at": "2026-12-10T04:55:10.614Z",
   "items": {
     "math:40": {
       "kind": "math",
@@ -3388,6 +3388,19 @@
       "last_pushed_at": "2026-12-09T09:50:36.835Z",
       "language": "python",
       "lines": 12
+    },
+    "lab:91c76ab2-7d3a-43a7-98ce-385aab6f1691": {
+      "kind": "lab",
+      "id": "91c76ab2-7d3a-43a7-98ce-385aab6f1691",
+      "title": "Train a Tiny CNN Image Classifier",
+      "difficulty": "hard",
+      "category": "Model Architecture",
+      "url": "https://www.deep-ml.com/labs/91c76ab2-7d3a-43a7-98ce-385aab6f1691",
+      "path": "labs/91c76ab2-7d3a-43a7-98ce-385aab6f1691-train-a-tiny-cnn-image-classifier",
+      "first_solved_at": "2026-12-10T04:55:09.213Z",
+      "last_pushed_at": "2026-12-10T04:55:09.213Z",
+      "language": "python",
+      "lines": 79
     }
   }
 }
